@@ -6,3 +6,7 @@ values with those verbs.
 
 ![](https://i.imgur.com/m8qNXJh.png)
 
+The letter following the percent sign indicates which verb to use. The most common
+verbs are:
+
+![](https://i.imgur.com/gMgmBFG.png)
