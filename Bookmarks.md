@@ -1,3 +1,6 @@
+* Title:	A Tour of Go
+  * Url:	https://tour.golang.org/list
+
 * Title:	The Go Programming Language Blog
   * Url:	https://blog.golang.org/
 
