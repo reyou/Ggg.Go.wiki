@@ -1,3 +1,6 @@
+* Title:	The Go Programming Language Blog
+  * Url:	https://blog.golang.org/
+
 * Title:	Go (programming language) - Wikipedia
   * Url:	https://en.wikipedia.org/wiki/Go_(programming_language)
 
