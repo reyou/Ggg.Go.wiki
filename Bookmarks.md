@@ -1,3 +1,6 @@
+* Title:	Home · golang/go Wiki
+  * Url:	https://github.com/golang/go/wiki
+
 * Title:	A Tour of Go
   * Url:	https://tour.golang.org/list
 
