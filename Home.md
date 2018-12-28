@@ -1,3 +1,12 @@
+### FUNCTION PARAMETERS RECEIVE COPIES OF THE ARGUMENTS
+
+**Go is a "pass­by­value" language; function parameters receive a copy  of the**
+**arguments from the function call.**
+
+This is fine in most cases. But if you want to pass a variable's value to a function and have it change the value in some way, you'll run into trouble. 
+
+The function **can only change the copy of the value in its parameter**, **not the original**. So any changes you make within the function **won't be visible outside it**!
+
 ### Short variable declarations
 * Title:	A Tour of Go
   * Url:	https://tour.golang.org/basics/10
