@@ -1,3 +1,21 @@
+### Nested Packages
+
+![](https://i.imgur.com/1x3LrX2.png)
+![](https://i.imgur.com/blRN9b0.png)
+```
+package main
+
+import "greeting"
+import "greeting/deutsch"
+
+func main() {
+	greeting.Hello()
+	greeting.Hi()
+	deutsch.GutenTag()
+	deutsch.Hallo()
+}
+```
+
 ### PACKAGE NAMING CONVENTIONS
 
 Developers using a package are going to need to type its name each and every time they
