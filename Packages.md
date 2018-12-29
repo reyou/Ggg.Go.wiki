@@ -1,3 +1,20 @@
+### PACKAGE NAMING CONVENTIONS
+
+Developers using a package are going to need to type its name each and every time they
+call a function from that package. (Think of  fmt.Printf ,  fmt.Println ,  fmt.Print , etc.) To
+make that as painless as possible, there are a few rules package names should follow:
+
+* A package name **should be all lower­case**.
+* The name **should be abbreviated** if the meaning is fairly obvious (such as  **fmt**).
+* It **should be one word**, if possible. If two words are needed, they **should not be**
+**separated by underscores**, and the second word **should not be capitalized**. (The  **strconv**
+package is one example.)
+* Imported package names **can conflict with local variable names**, so don't use a name
+that package users are likely to want to use as well. (For example, if the  strings  package
+were named  **string**, no one who imported that package **would be able to name a local**
+**variable  string**).
+
+***
 Functions whose names begin with a **lower-case** letter are
 **unexported**, meaning they can only be used within their own
 package. To use a function from a different package, its name
