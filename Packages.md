@@ -1,3 +1,8 @@
+### PUBLISHING PACKAGES
+
+![](https://i.imgur.com/hbC0bqe.png)
+![](https://i.imgur.com/L7qWzF3.png)
+
 ### INSTALLING PACKAGES WITH "GO INSTALL"
 
 From a terminal, type  `go install` , followed
