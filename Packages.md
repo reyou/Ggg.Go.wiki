@@ -1,7 +1,17 @@
+### DOWNLOADING AND INSTALLING PACKAGES WITH "GO GET"
+
+```
+$ go get github.com/headfirstgo/greeting
+```
+
 ### PUBLISHING PACKAGES
 
 ![](https://i.imgur.com/hbC0bqe.png)
 ![](https://i.imgur.com/L7qWzF3.png)
+
+all the programs that rely on our  keyboard  package should resume working normally.
+
+![](https://i.imgur.com/nGLudYm.png)
 
 ### INSTALLING PACKAGES WITH "GO INSTALL"
 
