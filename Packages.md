@@ -1,3 +1,9 @@
+### READING PACKAGE DOCUMENTATION WITH "GO DOC"
+
+You can get a documentation for a package by passing its import path to  go doc . For example, we can get info on the  strconv  package by running  `go doc strconv` 
+
+![](https://i.imgur.com/UBrUO6X.png)
+
 ### DOWNLOADING AND INSTALLING PACKAGES WITH "GO GET"
 
 ```
