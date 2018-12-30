@@ -13,3 +13,7 @@
 * Title:	The Go Programming Language
   * Url:	https://golang.org/
 
+### Learning
+
+* Title:	Golang - The Go Programming Language - golangprograms.com
+  * Url:	http://www.golangprograms.com/go-language.html
