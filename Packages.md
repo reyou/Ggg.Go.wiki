@@ -4,6 +4,18 @@
 $ go get github.com/headfirstgo/greeting
 ```
 
+You
+can use the  greeting ,  dansk , and  deutsch  packages in a program with an  import  statement
+like this:
+
+```
+import (
+       "github.com/headfirstgo/greeting"
+       "github.com/headfirstgo/greeting/dansk"
+       "github.com/headfirstgo/greeting/deutsch"
+)
+```
+
 ### PUBLISHING PACKAGES
 
 ![](https://i.imgur.com/hbC0bqe.png)
