@@ -1,3 +1,18 @@
+### INSTALLING PACKAGES WITH "GO INSTALL"
+
+From a terminal, type  `go install` , followed
+by a space, then the import path of the package you want to install ( greeting ). **It doesn't**
+**matter what directory you do this from**; the  go  tool will look up the package source code
+within your workspace based on its import path.
+
+```
+C:\Go\pkg\windows_amd64\greeting
+```
+
+![](https://i.imgur.com/ARc96te.png)
+
+*** 
+
 ### Nested Packages
 
 ![](https://i.imgur.com/1x3LrX2.png)
