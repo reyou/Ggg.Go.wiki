@@ -1,3 +1,8 @@
+As always, Go requires that you use every variable you declare. If we stop using the  index
+variable from our  for  ...  range  loop, we'll get a compile error:
+
+![](https://i.imgur.com/mlQrdA3.png)
+
 ### ZERO VALUES IN ARRAYS
 As with variables, when an array is created, **all the values it contains are initialized to**
 **the zero value for the type that array holds**. So an array of  int  values is filled with zeros
