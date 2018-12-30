@@ -1,3 +1,19 @@
+### DOCUMENTING YOUR PACKAGES WITH DOC COMMENTS
+
+![](https://i.imgur.com/KPSoGCY.png)
+
+There are a few conventions to follow when adding doc comments:  
+
+* Comments **should be complete sentences**. 
+* Package comments **should begin with "Package"** followed by the package name.  
+ // Package mypackage enables widget management.  
+* Function comments **should begin with the name of the function** they describe.  
+ // MyFunction converts widgets to gizmos.  
+* You can include **code examples** in your comments by indenting them.  
+* Other than indentation for code samples, don't add extra punctuation characters for
+ emphasis or formatting. Doc comments will be displayed as plain text, and should be
+ formatted that way.
+
 ### READING PACKAGE DOCUMENTATION WITH "GO DOC"
 
 You can get a documentation for a package by passing its import path to  go doc . For example, we can get info on the  strconv  package by running  `go doc strconv` 
