@@ -1,3 +1,40 @@
+So all we need to do is add an ellipsis following the  numbers  slice in our call to  average ...
+
+```
+package main
+
+import (
+	"fmt"
+	"log"
+	"os"
+	"strconv"
+)
+
+func main() {
+	arguments := os.Args[1:]
+	if len(arguments) == 0 {
+		arguments = []string{"0", "50", "100"}
+	}
+	numbers := []float64{}
+	for _, argument := range arguments {
+		number, err := strconv.ParseFloat(argument, 64)
+		if err != nil {
+			log.Fatal(err)
+		}
+		numbers = append(numbers, number)
+	}
+	fmt.Printf("Average: %0.2f\n", average(numbers...))
+}
+
+func average(numbers ...float64) float64 {
+	var sum float64
+	for _, number := range numbers {
+		sum += number
+	}
+	return sum / float64(len(numbers))
+}
+```
+
 ### Slices
 you may find it's generally better to create slices using make  or a slice literal, rather than creating an array and using a slice operator on it. 
 With make  and with slice literals, you never have to work with the underlying array.
