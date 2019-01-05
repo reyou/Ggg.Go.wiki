@@ -1,3 +1,21 @@
+```
+package main
+
+import "fmt"
+
+func main() {
+	letters := []string{"a", "b", "c"}
+	for i := 0; i < len(letters); i++ {
+		fmt.Println(letters[i])
+	}
+	fmt.Println("")
+	for _, letter := range letters {
+		fmt.Println(letter)
+	}
+
+}
+```
+***
 As always, Go requires that you use every variable you declare. If we stop using the  index
 variable from our  for  ...  range  loop, we'll get a compile error:
 
