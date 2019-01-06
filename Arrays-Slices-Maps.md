@@ -1,3 +1,7 @@
+The  `for  ...  range`  loop processes map `key/value pairs` in **random order**. If you need a
+specific order, you'll need to **handle that yourself**.
+***
+
 ### Sorting
 ```
 package main
