@@ -1,3 +1,7 @@
+### SETTING UP A STRUCT WITHIN ANOTHER STRUCT
+
+![](https://i.imgur.com/nb7jttx.png)
+
 ### Packages, Exporting Structs
 
 ```
