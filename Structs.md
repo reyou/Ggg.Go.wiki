@@ -1,3 +1,18 @@
+### Packages, Exporting Structs
+
+```
+package magazine
+
+// Subscriber is magazine subscriber
+type Subscriber struct {
+	Name   string
+	Rate   float64
+	Active bool
+}
+```
+
+![](https://i.imgur.com/Le4JhqD.png)
+
 **using pointers** ensures that only one copy of each struct needs to be kept in memory, while still allowing the program to work as normal.
 
 ```
