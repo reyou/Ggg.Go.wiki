@@ -1,3 +1,36 @@
+### methods pointer receiver
+```
+package main
+
+import "fmt"
+
+// MyType qqq
+type MyType string
+
+func (m MyType) method() {
+	fmt.Println("Method with value receiver")
+}
+
+func (m *MyType) pointerMethod() {
+	fmt.Println("Method with pointer receiver")
+}
+
+func main() {
+	value := MyType("a value")
+	pointer := &value
+	value.method()
+	value.pointerMethod()
+	pointer.pointerMethod()
+}
+```
+```
+API server listening at: 127.0.0.1:39842
+Method with value receiver
+Method with pointer receiver
+Method with pointer receiver
+```
+***
+
 ### methods
 
 ```
